@@ -1,48 +1,59 @@
-<table border="0" style="border-collapse: collapse; background: transparent;">
-  <tr>
-    <td width="50%" align="center">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=alhaj22&show_icons=true&theme=transparent&hide_border=false&border_color=38bdf844&title_color=38bdf8&icon_color=818cf8&text_color=94a3b8&rank_icon=github&include_all_commits=true" alt="Main Stats" />
-    </td>
-    <td width="50%" align="center">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alhaj22&layout=compact&theme=transparent&hide_border=false&border_color=38bdf844&title_color=38bdf8&text_color=94a3b8" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+<img src="./assets/hero.svg" width="100%" alt="Alhaj Khan — mission control hero" />
 
 <br/>
 
-<img width="85%" src="https://streak-stats.demolab.com/?user=alhaj22&theme=transparent&hide_border=false&border=38bdf844&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b" alt="Commit Streak" />
+<a href="https://github.com/alhaj22"><img src="https://img.shields.io/badge/GitHub-alhaj22-070b14?style=for-the-badge&logo=github&logoColor=ffb347&labelColor=070b14&color=ffb347" /></a>
+<a href="https://www.linkedin.com/in/alhaj22/"><img src="https://img.shields.io/badge/LinkedIn-connect-070b14?style=for-the-badge&logo=linkedin&logoColor=9be7ff&labelColor=070b14&color=9be7ff" /></a>
+<a href="mailto:alhajkhan9978@gmail.com"><img src="https://img.shields.io/badge/Mail-say_hi-070b14?style=for-the-badge&logo=gmail&logoColor=ff5d73&labelColor=070b14&color=ff5d73" /></a>
+<img src="https://komarev.com/ghpvc/?username=alhaj22&style=for-the-badge&color=ffb347&label=PROFILE+VIEWS&labelColor=070b14" />
 
 <br/><br/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=alhaj22&bg_color=030712&color=38bdf8&line=818cf8&point=f8fafc&area=true&hide_border=false&border=38bdf844" alt="Activity Graph" />
-
-<br/><br/>
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=alhaj22&theme=radical&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies" />
+<img src="./assets/terminal.svg" width="88%" alt="terminal profile" />
 
 </div>
 
-<img width="100%" src="./assets/divider-pulse.svg" alt="Pulse Divider" />
-
-### 🔐 `ESTABLISH_ENCRYPTED_UPLINK`
+<img src="./assets/divider-pulse.svg" width="100%" alt="" />
 
 <div align="center">
 
-<a href="https://github.com/alhaj22" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-030712?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=030712" />
-</a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/alhaj22/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-030712?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=030712" />
-</a>
-&nbsp;&nbsp;
-<a href="mailto:alhajkhan9978@gmail.com">
-  <img src="https://img.shields.io/badge/Secure_Mail-030712?style=for-the-badge&logo=gmail&logoColor=818cf8&labelColor=030712" />
-</a>
+### Tech stack, in orbit
 
-<br/><br/>
+<img src="./assets/orbit-stack.svg" width="88%" alt="orbiting tech stack" />
 
-<img width="100%" src="./assets/footer-wave.svg" alt="Liquid Glass Wave Footer" />
+</div>
+
+<img src="./assets/divider-pulse.svg" width="100%" alt="" />
+
+<div align="center">
+
+### Telemetry
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=alhaj22&show_icons=true&hide_border=true&bg_color=070b14&title_color=ffb347&icon_color=9be7ff&text_color=c9d6ea&ring_color=ffb347&include_all_commits=true" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alhaj22&layout=donut-vertical&hide_border=true&bg_color=070b14&title_color=ffb347&text_color=c9d6ea" />
+
+<br/>
+
+<img width="92%" src="https://streak-stats.demolab.com/?user=alhaj22&hide_border=true&background=070b14&ring=ffb347&fire=ff5d73&currStreakLabel=ffb347&sideLabels=9be7ff&currStreakNum=ffffff&sideNums=ffffff&dates=5b6b86" />
+
+<br/>
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=alhaj22&bg_color=070b14&color=9be7ff&line=ffb347&point=ffffff&area=true&area_color=ffb347&hide_border=true" />
+
+</div>
+
+<img src="./assets/divider-pulse.svg" width="100%" alt="" />
+
+<div align="center">
+
+### Contribution snake (eats my commits)
+
+<img src="https://raw.githubusercontent.com/alhaj22/alhaj22/output/github-snake-dark.svg" width="96%" alt="snake" />
+
+<br/>
+
+<img src="./assets/footer-wave.svg" width="100%" alt="" />
 
 </div>
