@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" width="380" height="280">
+  <rect width="380" height="280" rx="12" fill="#050507" stroke="#27272a" stroke-width="1.5"/>
+  <text x="22" y="34" font-family="Consolas, monospace" font-size="13" fill="#ffffff" letter-spacing="2">02 // TARGET RADAR</text>
+  <line x1="22" y1="48" x2="358" y2="48" stroke="#18181b" stroke-width="1.5"/>
+
+  <g transform="translate(190, 158)">
+    <circle r="86" fill="none" stroke="#27272a" stroke-width="1.5"/>
+    <circle r="58" fill="none" stroke="#27272a" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <circle r="30" fill="none" stroke="#ff3b00" stroke-width="1.5" opacity="0.6"/>
+    <line x1="-94" y1="0" x2="94" y2="0" stroke="#18181b" stroke-width="1.2"/>
+    <line x1="0" y1="-94" x2="0" y2="94" stroke="#18181b" stroke-width="1.2"/>
+
+    <!-- Rotating Sweep Beam -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.5s" repeatCount="indefinite"/>
+      <path d="M 0 0 L 0 -86 A 86 86 0 0 1 60 -61 Z" fill="#ff3b00" opacity="0.22"/>
+      <line x1="0" y1="0" x2="0" y2="-86" stroke="#ff3b00" stroke-width="2"/>
+    </g>
+
+    <!-- Target Blips -->
+    <circle cx="42" cy="-35" r="4" fill="#ffffff">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-48" cy="28" r="4" fill="#ff3b00">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="22" y="264" font-family="Consolas, monospace" font-size="12" fill="#a1a1aa">13 PUBLIC REPOS  •  MODE: LOCKED</text>
+</svg>

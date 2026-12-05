@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#27272a"/>
+    </pattern>
+    <linearGradient id="orangeGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff3b00"/>
+      <stop offset="100%" stop-color="#ff8800"/>
+    </linearGradient>
+    <clipPath id="tickerClip">
+      <rect x="30" y="276" width="1140" height="36" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="340" rx="14" fill="#050507" stroke="#27272a" stroke-width="2"/>
+  <rect width="1200" height="340" rx="14" fill="url(#dots)"/>
+
+  <!-- Top Industrial Bar -->
+  <rect x="30" y="24" width="12" height="12" fill="#ff3b00">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  <text x="54" y="35" font-family="Consolas, monospace" font-size="13" fill="#a1a1aa" letter-spacing="3">UNIT // ALHAJ-22   •   BUILD: PRODUCTION   •   LOC: INDIA</text>
+  <text x="1170" y="35" text-anchor="end" font-family="Consolas, monospace" font-size="13" fill="#ff3b00" letter-spacing="2">[SYS.ACTIVE]</text>
+  <line x1="30" y1="52" x2="1170" y2="52" stroke="#27272a" stroke-width="1.5"/>
+
+  <!-- Massive Brutalist Typography -->
+  <text x="34" y="148" font-family="'Segoe UI', Arial Black, sans-serif" font-weight="900" font-size="84" fill="#ffffff" letter-spacing="-2">ALHAJ<tspan fill="#ff3b00">.</tspan>DEV</text>
+  <text x="38" y="192" font-family="Consolas, monospace" font-size="20" fill="#d4d4d8" letter-spacing="2">
+    FULL-STACK ARCHITECT  //  MERN • JAVA • PYTHON • RUST
+  </text>
+
+  <!-- Spec Pills -->
+  <g transform="translate(38, 214)" font-family="Consolas, monospace" font-size="12" font-weight="bold">
+    <rect width="150" height="28" rx="4" fill="#18181b" stroke="#ff3b00" stroke-width="1.2"/>
+    <text x="75" y="18" text-anchor="middle" fill="#ff3b00">REST &amp; AUTH</text>
+
+    <rect x="162" width="165" height="28" rx="4" fill="#18181b" stroke="#3f3f46" stroke-width="1.2"/>
+    <text x="244" y="18" text-anchor="middle" fill="#ffffff">MONGODB SCALE</text>
+
+    <rect x="339" width="175" height="28" rx="4" fill="#18181b" stroke="#3f3f46" stroke-width="1.2"/>
+    <text x="426" y="18" text-anchor="middle" fill="#ffffff">JAVA &amp; PYTHON</text>
+
+    <rect x="526" width="165" height="28" rx="4" fill="#18181b" stroke="#3f3f46" stroke-width="1.2"/>
+    <text x="608" y="18" text-anchor="middle" fill="#a1a1aa">KOTLIN &amp; RUST</text>
+  </g>
+
+  <!-- Right Side: Rotating 3D-Style Wireframe Reactor -->
+  <g transform="translate(1015, 162)">
+    <polygon points="0,-78 68,-39 68,39 0,78 -68,39 -68,-39" fill="none" stroke="#27272a" stroke-width="2"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+      <polygon points="0,-64 55,-32 55,32 0,64 -55,32 -55,-32" fill="none" stroke="#ff3b00" stroke-width="2"/>
+      <line x1="0" y1="-64" x2="0" y2="64" stroke="#3f3f46" stroke-width="1.2"/>
+      <line x1="-55" y1="-32" x2="55" y2="32" stroke="#3f3f46" stroke-width="1.2"/>
+      <line x1="-55" y1="32" x2="55" y2="-32" stroke="#3f3f46" stroke-width="1.2"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="9s" repeatCount="indefinite"/>
+      <rect x="-30" y="-30" width="60" height="60" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+    </g>
+    <circle r="8" fill="#ff3b00">
+      <animate attributeName="r" values="6;11;6" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Bottom Scrolling LED Ticker -->
+  <rect x="30" y="276" width="1140" height="36" rx="6" fill="#0e0e12" stroke="#27272a" stroke-width="1.2"/>
+  <g clip-path="url(#tickerClip)">
+    <text y="299" font-family="Consolas, monospace" font-size="13" fill="#ff3b00" letter-spacing="2">
+      [01] SAFARNAMA: MERN FULL-STACK   ///   [02] CYBER-SECURITY: PYTHON ENGINE   ///   [03] PRITHON-DPC: KOTLIN MDM   ///   [04] AIRSHARE: RUST P2P   ///   [05] READY TO SHIP PRODUCTION SYSTEMS
+      <animate attributeName="x" values="1180;-1350" dur="16s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
